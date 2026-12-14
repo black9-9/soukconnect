@@ -36,7 +36,7 @@ web/           pages web (ateliers A1 à A3, interface du TP8)
 docs/          conception, mesures, documentation
 mesures/       scripts de mesure de performance (TP4, TP5)
 IA.md          journal d'utilisation de l'IA
-```
+
 
 ## Avancement
 
