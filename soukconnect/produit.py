@@ -1,4 +1,5 @@
 """Les produits vendus par les coopératives : une hiérarchie de classes."""
+
 from __future__ import annotations
 
 import re

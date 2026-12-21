@@ -1,4 +1,5 @@
 """Les moyens de paiement : un contrat commun, plusieurs implémentations."""
+
 from __future__ import annotations
 
 import itertools
@@ -116,9 +117,7 @@ class PaiementLivraison(MoyenPaiement):
         self._verifier_montant(montant)
         if montant > self.PLAFOND:
             raise PaiementRefuse("Paiement à la livraison : plafond de 3 000 dirhams dépassé")
-        return RecuPaiement(
-            self.libelle, montant, "À encaisser par le livreur", encaisse=False
-        )
+        return RecuPaiement(self.libelle, montant, "À encaisser par le livreur", encaisse=False)
 
 
 class PaiementMobile(MoyenPaiement):

@@ -18,9 +18,7 @@ TAILLES = [1_000, 10_000, 100_000]
 def construire_catalogue(n: int) -> Catalogue:
     catalogue = Catalogue()
     for i in range(n):
-        catalogue.ajouter(
-            ProduitEnStock(sku_numero(i), f"Article {i}", Decimal("10"), 1)
-        )
+        catalogue.ajouter(ProduitEnStock(sku_numero(i), f"Article {i}", Decimal("10"), 1))
     return catalogue
 
 
@@ -48,10 +46,7 @@ def main() -> None:
             mediane_ms(vider_liste, n),
             mediane_ms(vider_deque, n),
         ]
-        print(
-            f"{n:>13} | "
-            + " | ".join(f"{valeur:>13.5f}" for valeur in valeurs)
-        )
+        print(f"{n:>13} | " + " | ".join(f"{valeur:>13.5f}" for valeur in valeurs))
 
 
 if __name__ == "__main__":

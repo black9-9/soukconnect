@@ -130,10 +130,7 @@ def test_un_arbre_rempli_au_hasard_reste_bas():
 @pytest.mark.parametrize("graine", range(20))
 def test_l_arbre_et_le_filtre_lineaire_donnent_le_meme_resultat(graine):
     hasard = random.Random(graine)
-    produits = [
-        produit(f"ART-{i:03d}", str(hasard.randint(10, 900)))
-        for i in range(200)
-    ]
+    produits = [produit(f"ART-{i:03d}", str(hasard.randint(10, 900))) for i in range(200)]
     arbre = ArbrePrix()
     for article in produits:
         arbre.inserer(article)

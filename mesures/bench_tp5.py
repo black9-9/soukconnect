@@ -106,10 +106,7 @@ def mesurer_arbre_degenere() -> list[tuple[int, int, float]]:
     """Insérer des prix déjà triés : chaque insertion parcourt la branche."""
     lignes = []
     for n in [1_000, 2_000, 4_000]:
-        produits = [
-            ProduitEnStock(sku_numero(i), "A", Decimal(i + 1), 1)
-            for i in range(n)
-        ]
+        produits = [ProduitEnStock(sku_numero(i), "A", Decimal(i + 1), 1) for i in range(n)]
         debut = time.perf_counter()
         arbre = construire_arbre(produits)
         lignes.append((n, arbre.hauteur(), (time.perf_counter() - debut) * 1000))
